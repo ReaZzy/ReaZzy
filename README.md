@@ -4,7 +4,7 @@ Website & Blog: https://nebela.dev
 <big><pre>
 Email: maxim.nebela@gmail.com
 Telegram: @reazzy1
-LinkedIn: [Maxim Nebela](https://www.linkedin.com/in/maksym-nebela/)
+LinkedIn: [Maksym Nebela](https://www.linkedin.com/in/maksym-nebela/)
 </pre></big>
 
 <big><pre>
